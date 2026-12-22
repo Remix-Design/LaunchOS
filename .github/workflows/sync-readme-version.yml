@@ -28,4 +28,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Sync README version
-          file_pattern: README.md README_CN.md README_TW.md README_JA.md
+          file_pattern: README.md README_CN.md README_TW.md README_JA.md README_DE.md README_FR.md
