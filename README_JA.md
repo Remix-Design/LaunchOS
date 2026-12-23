@@ -118,6 +118,11 @@
   </tr>
   <tr>
     <td align="center">
+      <img src="assets/icon-flexible.svg" alt="自由配置" width="72" /><br />
+      <strong>自由配置</strong><br />
+      <sub><code>PRO</code></sub>
+    </td>
+    <td align="center">
       <img src="assets/icon-rename.svg" alt="アプリ名のカスタマイズ" width="72" /><br />
       <strong>アプリ名のカスタマイズ</strong><br />
       <sub><code>PRO</code></sub>
@@ -132,13 +137,13 @@
       <strong>Dockメニューからアプリにアクセス</strong><br />
       <sub><code>PRO</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="assets/icon-app-source.svg" alt="アプリソースのカスタマイズ" width="72" /><br />
       <strong>アプリソースのカスタマイズ</strong><br />
       <sub><code>PRO</code></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="assets/icon-reorganize.svg" alt="レイアウトを再整理" width="72" /><br />
       <strong>レイアウトを再整理</strong><br />

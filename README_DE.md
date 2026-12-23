@@ -118,6 +118,11 @@ Wir haben die Details überarbeitet, die im Alltag den Unterschied machen, und n
   </tr>
   <tr>
     <td align="center">
+      <img src="assets/icon-flexible.svg" alt="Flexible Platzierung" width="72" /><br />
+      <strong>Flexible Platzierung</strong><br />
+      <sub><code>PRO</code></sub>
+    </td>
+    <td align="center">
       <img src="assets/icon-rename.svg" alt="Apps individuell umbenennen" width="72" /><br />
       <strong>Apps individuell umbenennen</strong><br />
       <sub><code>PRO</code></sub>
@@ -132,13 +137,13 @@ Wir haben die Details überarbeitet, die im Alltag den Unterschied machen, und n
       <strong>Apps über das Dock-Menü öffnen</strong><br />
       <sub><code>PRO</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="assets/icon-app-source.svg" alt="Eigene App Quellen" width="72" /><br />
       <strong>Eigene App Quellen</strong><br />
       <sub><code>PRO</code></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="assets/icon-reorganize.svg" alt="Layout neu organisieren" width="72" /><br />
       <strong>Layout neu organisieren</strong><br />

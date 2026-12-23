@@ -118,6 +118,11 @@ Nous avons soigné les détails qui comptent au quotidien et ajouté des fonctio
   </tr>
   <tr>
     <td align="center">
+      <img src="assets/icon-flexible.svg" alt="Placement libre" width="72" /><br />
+      <strong>Placement libre</strong><br />
+      <sub><code>PRO</code></sub>
+    </td>
+    <td align="center">
       <img src="assets/icon-rename.svg" alt="Renommer une application personnalisée" width="72" /><br />
       <strong>Renommer une application personnalisée</strong><br />
       <sub><code>PRO</code></sub>
@@ -132,13 +137,13 @@ Nous avons soigné les détails qui comptent au quotidien et ajouté des fonctio
       <strong>Accéder aux apps depuis le menu Dock</strong><br />
       <sub><code>PRO</code></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center">
       <img src="assets/icon-app-source.svg" alt="Sources d'applications personnalisées" width="72" /><br />
       <strong>Sources d'applications personnalisées</strong><br />
       <sub><code>PRO</code></sub>
     </td>
-  </tr>
-  <tr>
     <td align="center">
       <img src="assets/icon-reorganize.svg" alt="Réorganiser la disposition" width="72" /><br />
       <strong>Réorganiser la disposition</strong><br />
